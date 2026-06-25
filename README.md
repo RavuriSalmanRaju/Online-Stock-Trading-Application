@@ -1,30 +1,126 @@
-# Stock Trading Application
-Is a Desktop application built with electron and sqlite3, the database is stored locally, there are 500 comapnies in total that you can paper trade on, the app will call an API once a day to get the prices of the stocks, thats the only time the app will use internet.
+# 📈 Online Stock Trading Application
 
-## Install the Application
-[Download the executable from releases]() for your platform.
+A desktop-based **Online Stock Trading Application** developed using **Electron.js**, **Node.js**, **SQLite**, **JavaScript**, **HTML**, and **CSS**. The application provides a simulated stock trading environment where users can register, manage funds, buy and sell stocks, and track their investment portfolio. All data is stored locally using a SQLite database.
 
+---
 
-## Project Details 
-this is a DBMS project under VTU scheme for the part 2 section of DBMS labs, 
-the tech that app uses:
-- Electron.js to compile for the desktops
-- SQLlite3 as database interfacing with sql.js module
-- React with CDN for the UI and Bulma CSS for the components and style.
+# 🚀 Features
 
-## Projuct Folder Structure
+* User Registration and Login
+* Secure User Authentication
+* Stock Buy and Sell Operations
+* Portfolio Management
+* Fund Management
+* Transaction History
+* Responsive Desktop Interface
+* Local SQLite Database Storage
+* Backend API Modules for Database Operations
 
-Folder `playground` `data_resource` are not required for the running of the application it is in the `.gitignore`
-the basic files need for electron:
--   main.js
--   preload.js
--   index.html
+---
 
-The `backend` directory holds all the API functions that are used in the frontend to interact with the sqlite db, this folder also contains the `sqlite` database file.
+# 🛠️ Tech Stack
+
+* **Frontend:** HTML, CSS, JavaScript
+* **Desktop Framework:** Electron.js
+* **Backend:** Node.js
+* **Database:** SQLite (sql.js)
+* **Security:** bcrypt
+
+---
+
+# 📁 Project Structure
+
+```text
+Online_Stock_Trading_application_project_master
+│
+├── backend/                  # Backend modules and SQLite database
+├── public/                   # Frontend UI files
+├── playground/               # Development resources
+├── project_documentation/    # Project documentation
+├── main.js                   # Electron entry point
+├── preload.js                # Secure bridge between frontend and backend
+├── package.json              # Project configuration
+└── README.md
+```
+
+---
+
+# ⚙️ Backend Modules
+
+The **backend** directory contains the application's business logic.
+
+* **userApi.js** – User registration and authentication
+* **orders.js** – Buy and sell stock transactions
+* **funds.js** – Fund management
+* **portfolioQueries.js** – Portfolio and investment details
+* **queryCompanies.js** – Company and stock information
+* **database.sqlite** – Local SQLite database
+
+---
+
+# ▶️ Installation
+
+## Clone the Repository
+
+```bash
+git clone https://github.com/RavuriSalmanRaju/Online-Stock-Trading-Application.git
+```
+
+## Navigate to the Project Folder
+
+```bash
+cd Online-Stock-Trading-Application
+```
+
+## Install Dependencies
+
+```bash
+npm install
+```
 
 ## Run the Application
--   clone the git repo
--   `npm install`
--   `npm run start`
-should run the electron start script and the app should be running
 
+```bash
+npm start
+```
+
+---
+
+# 💾 Database
+
+The application uses a **SQLite** database (`database.sqlite`) to store:
+
+* User Information
+* Company Details
+* Stock Data
+* Portfolio Information
+* Transaction History
+* Fund Details
+
+---
+
+# 🔒 Authentication
+
+* User Registration
+* Secure Login
+* Password Encryption using **bcrypt**
+* Session-based Authentication
+
+---
+
+# 📌 Future Enhancements
+
+* Live Stock Market API Integration
+* Real-Time Stock Price Updates
+* Interactive Stock Price Charts
+* Email Notifications
+* Admin Dashboard
+* Watchlist Feature
+
+---
+
+# 👨‍💻 Author
+
+**Ravuri Salman Raju**
+
+GitHub: https://github.com/RavuriSalmanRaju
